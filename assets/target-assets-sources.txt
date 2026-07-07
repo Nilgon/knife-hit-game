@@ -1,0 +1,20 @@
+Fruit target assets.
+
+Orange SVG trial:
+https://openclipart.org/download/297188/orange-slice.svg
+
+Current PNG targets from Twemoji:
+Orange:
+https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f34a.png
+
+Watermelon:
+https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f349.png
+
+Kiwi:
+https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f95d.png
+
+Watermelon SVG trial, replaced because Phaser rendered it as a black shape:
+https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f349.svg
+
+Kiwi SVG trial, replaced because Phaser rendered it as a black shape:
+https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f95d.svg
